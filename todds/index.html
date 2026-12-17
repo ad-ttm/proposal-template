@@ -126,6 +126,54 @@ p+p{margin-top:14px}
 .incl b{display:block;font-size:17px}
 .incl span{display:block;font-size:15.5px;color:#3A4354;margin-top:3px}
 
+
+/* try hiding: the robots always find you */
+.hide-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.caught{font-family:"Cal Sans",sans-serif;font-weight:600;font-size:18px;color:var(--mute)}
+.caught b{color:var(--blue);font-size:26px;margin-left:6px}
+.stage{position:relative;margin-top:36px;border-radius:16px;background:linear-gradient(#EAF2FC 0,#EAF2FC 82%,#DCE4EF 82%);overflow:hidden;border:1px solid var(--line)}
+.stage-inner{position:relative;width:640px;height:340px;transform-origin:0 0}
+.stage .sp{position:absolute;bottom:34px;transition:transform .6s cubic-bezier(.3,.7,.3,1),opacity .35s ease,left .9s cubic-bezier(.3,.7,.3,1),bottom .6s cubic-bezier(.3,.7,.3,1)}
+.hd{bottom:40px;height:110px}
+.hd img{height:100%;width:auto;filter:drop-shadow(0 4px 6px rgba(16,20,31,.25))}
+#hC{left:92px}#hD{left:182px}
+.hd.bob img{animation:bob 1.6s ease-in-out infinite}
+#hD.bob img{animation-delay:.4s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+.hd.sooty img{filter:grayscale(1) brightness(.55) contrast(1.3)}
+.ground{position:absolute;left:0;right:0;bottom:0;height:40px;background:#DCE4EF;z-index:2;pointer-events:none}
+.hd{z-index:1}
+.prop{opacity:0;z-index:3;pointer-events:none}
+.prop.on{opacity:1}
+#pSand{left:40px;width:330px;bottom:28px}
+#pType{left:70px;width:250px}
+#pDesk{left:46px;width:310px}
+#pAsh{left:80px;width:200px;z-index:3}
+.prop.pop{animation:pop .35s ease}
+@keyframes pop{from{transform:scale(.85)}to{transform:scale(1)}}
+#robot{left:700px;height:240px;bottom:36px;z-index:4}
+#robot img{height:100%;width:auto}
+#robot.walk img{animation:stomp .32s ease-in-out infinite}
+@keyframes stomp{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+#robot.party img{animation:hop .5s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.laser{position:absolute;height:6px;border-radius:6px;background:linear-gradient(90deg,#fff,#7FFBE8 30%,var(--teal));box-shadow:0 0 12px 4px rgba(43,181,160,.7);transform-origin:0 50%;z-index:5;opacity:0;pointer-events:none}
+.laser.fire{animation:fire .5s ease-out}
+@keyframes fire{0%{opacity:0;clip-path:inset(0 100% 0 0)}30%{opacity:1;clip-path:inset(0 0 0 0)}80%{opacity:1}100%{opacity:0}}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:6}
+.flash.go{animation:flash .45s ease-out}
+@keyframes flash{0%{opacity:0}20%{opacity:.9}100%{opacity:0}}
+.bubble{position:absolute;left:150px;bottom:170px;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:6px 12px;font-weight:700;font-size:15px;opacity:0;transition:opacity .3s ease;z-index:6;white-space:nowrap}
+.bubble.on{opacity:1}
+.stage-cap{margin-top:18px;min-height:56px}
+.stage-cap b{display:block;font-family:"Cal Sans",sans-serif;font-weight:600;font-size:24px;line-height:1.2}
+.stage-cap span{display:block;color:#2E3646;font-size:16.5px;margin-top:4px}
+.hides{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hides button{font:inherit;font-weight:700;font-size:15.5px;padding:12px 18px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:transform .15s ease}
+.hides button:hover{transform:translateY(-2px)}
+.hides button.side{background:var(--blue);border-color:var(--blue);color:#fff}
+.hides button:disabled{opacity:.45;cursor:wait;transform:none}
+
 /* the goal: things we'll get into, in no set order */
 .topics{margin-top:44px;font-family:"Cal Sans",sans-serif;font-weight:500;font-size:clamp(22px,2.8vw,32px);line-height:1.5;color:var(--mute);max-width:30ch}
 .topics span{color:var(--ink)}
@@ -240,6 +288,42 @@ footer{padding:30px 0;font-size:13px;color:var(--mute);border-top:1px solid var(
   </div>
 </section>
 
+<section class="band" id="hide">
+  <div class="wrap">
+    <div class="hide-head">
+      <div>
+        <p class="kick">Try hiding</p>
+        <h2>Go on then. Hide from it.</h2>
+        <p class="lede">You've been hiding from AI for a while. Pick a spot and see how it goes.</p>
+      </div>
+      <p class="caught" aria-live="polite">Times caught<b id="caught">0</b></p>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="stage-inner" id="stageIn">
+        <img class="sp prop" id="pAsh" src="img/ash.png" alt="">
+        <div class="sp hd" id="hC"><img src="img/head-courtney.png" alt=""></div>
+        <div class="sp hd" id="hD"><img src="img/head-dan.png" alt=""></div>
+        <img class="sp prop" id="pSand" src="img/sand.png" alt="">
+        <img class="sp prop" id="pType" src="img/typewriter.png" alt="">
+        <img class="sp prop" id="pDesk" src="img/desk.png" alt="">
+        <div class="ground"></div>
+        <div class="bubble" id="bubble">Nobody mention Claude...</div>
+        <div class="sp" id="robot"><img src="img/robot.png" alt=""></div>
+        <div class="laser" id="laser"></div>
+        <div class="flash" id="flash"></div>
+      </div>
+    </div>
+    <div class="stage-cap" id="stageCap" aria-live="polite"><b>Dan and Courtney, minding their own business.</b><span>Pick somewhere to hide.</span></div>
+    <div class="hides" id="hides">
+      <button type="button" data-hide="sand">Bury our heads in the sand</button>
+      <button type="button" data-hide="type">Stick with the typewriter</button>
+      <button type="button" data-hide="hope">Hope clients don't notice</button>
+      <button type="button" data-hide="desk">Hide under the desk</button>
+      <button type="button" class="side" data-hide="side">Or get the robots on our side</button>
+    </div>
+  </div>
+</section>
+
 <section class="band navy" id="backwards">
   <div class="wrap turn">
     <div>
@@ -337,6 +421,75 @@ footer{padding:30px 0;font-size:13px;color:var(--mute);border-top:1px solid var(
 <footer><div class="wrap">Prepared for Impactful Marketing by Test Tube Marketing, December 2026. Photographs: Impactful Marketing.</div></footer>
 
 <script>
+(function(){
+  // try hiding: every hiding spot ends the same way
+  var st=document.getElementById('stage'),inn=document.getElementById('stageIn');
+  function fit(){var k=st.clientWidth/640;inn.style.transform='scale('+k+')';st.style.height=(340*k)+'px';}
+  fit();window.addEventListener('resize',fit);
+  var $=function(id){return document.getElementById(id)};
+  var hC=$('hC'),hD=$('hD'),robot=$('robot'),laser=$('laser'),flash=$('flash'),bubble=$('bubble'),cap=$('stageCap');
+  var props={sand:$('pSand'),type:$('pType'),desk:$('pDesk')},ash=$('pAsh');
+  var btns=[].slice.call(document.querySelectorAll('#hides button'));
+  var n=0,busy=false;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var T=reduce?0:1;
+  var lines={
+    sand:["Found you.","Heads in the sand don't stop your clients finding Claude."],
+    type:["Found you.","The typewriter was lovely. So was the fax machine."],
+    hope:["Found you.","They noticed. They always notice."],
+    desk:["Found you.","Under the desk is the first place they look."]
+  };
+  function say(b,s){cap.innerHTML='<b>'+b+'</b><span>'+s+'</span>';}
+  function wait(ms){return new Promise(function(r){setTimeout(r,ms*T)});}
+  function heads(y,x){[hC,hD].forEach(function(h,i){h.style.transform='translateY('+y+'px)';h.style.left=(x!=null?x+i*90:(i?182:92))+'px';h.style.bottom='';});}
+  function reset(){
+    Object.keys(props).forEach(function(k){props[k].classList.remove('on')});
+    ash.classList.remove('on');bubble.classList.remove('on');
+    [hC,hD].forEach(function(h){h.classList.remove('sooty','bob');h.style.opacity=1;h.style.bottom='';h.style.zIndex='';});
+    heads(0);robot.style.left='700px';robot.classList.remove('walk','party');
+  }
+  function zap(tx,ty){
+    // gun tip sits about 4% across and 19% down the robot
+    var rx=parseFloat(robot.style.left)+10,ry=340-36-240+46;
+    var dx=tx-rx,dy=ty-ry,len=Math.sqrt(dx*dx+dy*dy),ang=Math.atan2(dy,dx)*180/Math.PI;
+    laser.style.left=rx+'px';laser.style.top=ry+'px';laser.style.width=len+'px';laser.style.transform='rotate('+ang+'deg)';
+    laser.classList.remove('fire');void laser.offsetWidth;laser.classList.add('fire');
+    flash.classList.remove('go');void flash.offsetWidth;flash.classList.add('go');
+  }
+  async function hide(k){
+    busy=true;btns.forEach(function(b){b.disabled=true});reset();
+    if(k==='side'){
+      say("Right then.","Let's try it the other way round.");
+      robot.classList.add('walk');robot.style.left='250px';await wait(950);robot.classList.remove('walk');
+      // heads hop up onto the robot's shoulders
+      hC.style.left='214px';hD.style.left='404px';hC.style.bottom='168px';hD.style.bottom='168px';hC.style.zIndex=5;hD.style.zIndex=5;
+      [hC,hD].forEach(function(h){h.classList.add('bob')});
+      await wait(650);robot.classList.add('party');
+      say("Much better.","Same robots, working for you now. That's the whole idea.");
+      busy=false;btns.forEach(function(b){b.disabled=false});return;
+    }
+    // hide
+    if(k==='hope'){[hC,hD].forEach(function(h){h.classList.add('bob')});bubble.classList.add('on');say("Shh.","Nobody mention Claude and it'll all be fine.");}
+    else{props[k].classList.add('on','pop');heads(k==='sand'?78:k==='desk'?72:-115);say("Hiding...","They'll never think to look here.");}
+    await wait(1100);
+    // the robot arrives
+    robot.classList.add('walk');robot.style.left='420px';await wait(950);robot.classList.remove('walk');
+    await wait(250);
+    zap(k==='hope'?180:200,k==='hope'?240:262);
+    await wait(180);
+    Object.keys(props).forEach(function(p){props[p].classList.remove('on')});bubble.classList.remove('on');
+    [hC,hD].forEach(function(h){h.style.opacity=0;h.classList.remove('bob')});
+    ash.classList.add('on','pop');
+    await wait(700);
+    // and out they pop, a bit sooty
+    [hC,hD].forEach(function(h){h.classList.add('sooty');h.style.zIndex=4});heads(10,110);hC.style.opacity=1;hD.style.opacity=1;
+    n++;$('caught').textContent=n;say(lines[k][0],lines[k][1]);
+    await wait(500);
+    robot.classList.add('walk');robot.style.left='700px';await wait(900);robot.classList.remove('walk');
+    busy=false;btns.forEach(function(b){b.disabled=false});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){if(!busy)hide(b.getAttribute('data-hide'))})});
+})();
 (function(){
   // the gap: two switches, four states
   var tC=document.getElementById('tC'),tY=document.getElementById('tY');
