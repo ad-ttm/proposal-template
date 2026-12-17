@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impactful Marketing | Proposal from Test Tube Marketing</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Prepared for Dan and Courtney at Impactful Marketing by Test Tube Marketing.">
+<link rel="preload" href="fonts/CalSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Cal Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/CalSans-Variable.woff2) format("woff2")}
+@font-face{font-family:Lato;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Lato-Regular.woff2) format("woff2")}
+@font-face{font-family:Lato;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/Lato-Italic.woff2) format("woff2")}
+@font-face{font-family:Lato;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/Lato-Bold.woff2) format("woff2")}
+:root{
+  --ink:#10141F;      /* Impactful ink */
+  --navy:#1E2A5A;     /* Impactful navy */
+  --blue:#1B74D8;     /* Impactful primary */
+  --blue-d:#1258A8;   /* Impactful primary dark */
+  --teal:#2BB5A0;     /* Impactful teal */
+  --surface:#F7F8FA;
+  --band:#EFF2F7;
+  --line:#E3E7EE;
+  --mute:#5B6472;
+  --off:#C9D0DB;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Lato,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.band{padding:100px 0}
+.band.soft{background:var(--surface)}
+.band.navy{background:var(--navy);color:#fff}
+h1,h2,h3{font-family:"Cal Sans",Lato,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.08;text-wrap:balance;color:var(--ink)}
+.navy h2,.navy h3{color:#fff}
+h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.6vw,54px);max-width:17ch}
+h3{font-size:22px;line-height:1.2}
+.kick{font-weight:700;font-size:15px;color:var(--blue);margin-bottom:14px}
+.navy .kick{color:#7FD9CB}
+.lede{font-size:20px;max-width:56ch;margin-top:22px;color:#2E3646}
+.navy .lede,.navy p{color:rgba(255,255,255,.84)}
+p+p{margin-top:14px}
+.small{font-size:14px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:10px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);color:var(--ink);transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.solid:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* top */
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 22px;max-width:1120px;margin:0 auto}
+.top img{height:30px;width:auto}
+.top p{font-size:14px;color:var(--mute);text-align:right;line-height:1.4}
+
+/* the toggle: Ads Manager's on/off, the switch they flip every day */
+.tg{position:relative;display:inline-block;width:46px;height:26px;flex:none;cursor:pointer}
+.tg input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:1}
+.tg span{position:absolute;inset:0;border-radius:99px;background:var(--off);transition:background .2s ease}
+.tg span:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(16,20,31,.3);transition:transform .2s ease}
+.tg input:checked+span{background:var(--blue)}
+.tg input:checked+span:after{transform:translateX(20px)}
+.tg input:focus-visible+span{outline:3px solid var(--teal);outline-offset:3px}
+
+/* hero */
+.hero{padding:40px 0 100px}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:center}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.prepared{margin-top:24px;font-size:15px;color:var(--mute)}
+
+/* the gap */
+.gap{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 60px -40px rgba(30,42,90,.45);overflow:hidden}
+.gap-head{padding:18px 22px;border-bottom:1px solid var(--line);background:var(--surface);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.gap-head b{font-family:"Cal Sans",sans-serif;font-weight:600;font-size:19px}
+.gap-head span{font-size:13px;color:var(--mute)}
+.sw{display:flex;align-items:center;gap:14px;padding:16px 22px;border-bottom:1px solid var(--line)}
+.sw label{font-weight:700;font-size:16px;cursor:pointer;flex:1}
+.sw small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.sw .st{font-size:13px;font-weight:700;color:var(--mute);min-width:24px;text-align:right}
+.sw .st.on{color:var(--blue)}
+.bars{padding:24px 22px 8px}
+.bar{margin-bottom:18px}
+.bar p{font-size:14px;font-weight:700;margin-bottom:7px;display:flex;justify-content:space-between}
+.track{position:relative;height:16px;border-radius:99px;background:var(--band)}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.fill.c{background:#9AA4B5}
+.fill.y{background:var(--blue)}
+.gapline{position:relative;height:30px;margin-top:-4px}
+.gapline i{position:absolute;top:8px;height:2px;background:var(--teal);transition:left .7s cubic-bezier(.2,.8,.2,1),width .7s cubic-bezier(.2,.8,.2,1)}
+.gapline i:before,.gapline i:after{content:"";position:absolute;top:-6px;width:2px;height:14px;background:var(--teal)}
+.gapline i:before{left:0}.gapline i:after{right:0}
+.gapline em{position:absolute;top:13px;font-style:normal;font-size:12px;font-weight:700;color:var(--teal);white-space:nowrap;transform:translateX(-50%);transition:left .7s cubic-bezier(.2,.8,.2,1)}
+.cap{padding:6px 22px 22px;min-height:118px}
+.cap b{display:block;font-family:"Cal Sans",sans-serif;font-weight:600;font-size:21px;line-height:1.2}
+.cap p{font-size:15.5px;color:#2E3646;margin-top:6px}
+.cap.swap{animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.gap-foot{padding:12px 22px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute)}
+
+/* what you told us */
+.told{display:grid;grid-template-columns:1fr;gap:48px;margin-top:44px}
+.photo{border-radius:14px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo-cap{font-size:13px;color:var(--mute);margin-top:10px}
+.quotes{border-top:1px solid var(--line)}
+.q{padding:24px 0;border-bottom:1px solid var(--line)}
+.q blockquote{font-family:"Cal Sans",sans-serif;font-weight:500;font-size:clamp(21px,2.3vw,26px);line-height:1.28;letter-spacing:-.005em}
+.q cite{display:block;font-style:normal;font-size:14px;color:var(--mute);margin-top:10px}
+
+/* backwards */
+.turn{display:grid;grid-template-columns:1fr;gap:40px;align-items:start;margin-top:10px}
+.big{font-family:"Cal Sans",sans-serif;font-weight:600;font-size:clamp(30px,3.6vw,42px);line-height:1.12;color:#fff;max-width:20ch}
+.big s{color:rgba(255,255,255,.45);text-decoration-thickness:3px;text-decoration-color:#7FD9CB}
+.facts{border-top:1px solid rgba(255,255,255,.16)}
+.facts li{list-style:none;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.facts b{display:block;color:#fff;font-size:18px}
+.facts span{display:block;color:rgba(255,255,255,.74);font-size:16px;margin-top:4px}
+
+/* what you get */
+.incl{border-top:2px solid var(--ink)}
+.incl li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line)}
+.incl li:last-child{border-bottom:0;padding-bottom:0}
+.incl b{display:block;font-size:17px}
+.incl span{display:block;font-size:15.5px;color:#3A4354;margin-top:3px}
+
+/* the goal: things we'll get into, in no set order */
+.topics{margin-top:44px;font-family:"Cal Sans",sans-serif;font-weight:500;font-size:clamp(22px,2.8vw,32px);line-height:1.5;color:var(--mute);max-width:30ch}
+.topics span{color:var(--ink)}
+.topics i{font-style:normal;color:var(--teal);padding:0 .3em}
+.topics-note{margin-top:28px;font-size:16.5px;color:#2E3646;max-width:58ch}
+.corner{display:grid;grid-template-columns:1fr;gap:48px;margin-top:44px;align-items:start}
+
+/* the ad set (price) */
+.price-grid{display:grid;grid-template-columns:1fr;gap:40px;margin-top:44px;align-items:start}
+.adset{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -40px rgba(30,42,90,.45)}
+.as-head{display:flex;align-items:center;gap:14px;padding:18px 22px;background:var(--surface);border-bottom:1px solid var(--line)}
+.as-head label{font-weight:700;font-size:16px;flex:1;cursor:pointer;line-height:1.3}
+.pill{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--band);color:var(--mute);white-space:nowrap}
+.pill.on{background:#E1F5F1;color:#17806F}
+.as-row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:15px 22px;border-bottom:1px solid var(--line);font-size:16px}
+.as-row dt{color:var(--mute);font-size:14px;padding-top:2px}
+.as-row dd b{font-family:"Cal Sans",sans-serif;font-weight:600;font-size:34px;line-height:1;letter-spacing:-.01em}
+.as-row dd small{font-size:15px;color:var(--mute)}
+.as-go{padding:20px 22px 24px}
+.as-go p{font-size:15.5px;color:#2E3646}
+.as-go .btn{margin-top:14px}
+.as-go[hidden]{display:none}
+.side h3{margin-bottom:8px}
+.side ul{list-style:none;margin-top:14px;border-top:1px solid var(--line)}
+.side li{padding:13px 0;border-bottom:1px solid var(--line)}
+.side li b{display:block;font-size:16px}
+.side li span{display:block;font-size:15px;color:var(--mute)}
+.side .keep{margin-top:34px}
+
+/* close */
+.close{padding:110px 0}
+.close-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+footer{padding:30px 0;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.05fr 1fr;gap:64px}
+  .told{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .photo{position:sticky;top:30px}
+  .turn{grid-template-columns:1fr 1fr;gap:72px}
+  .corner{grid-template-columns:1.1fr .9fr;gap:64px}
+  .price-grid{grid-template-columns:1.15fr .85fr;gap:64px}
+  .close-grid{grid-template-columns:1.1fr .9fr;gap:64px}
+}
+@media (max-width:520px){
+  body{font-size:17px}
+  .band{padding:72px 0}
+  .top p{font-size:12.5px}
+  .top img{height:24px}
+  .as-row{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img src="img/impactful-marketing-logo.png" alt="Impactful Marketing" width="900" height="207">
+  <p>Prepared for Dan and Courtney<br>by Test Tube Marketing</p>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Get there before your <em>clients</em> do.</h1>
+      <p class="lede">Getting you using AI properly, so you get even better at what you already do. Then the next time a client says "I could just do this with Claude", you've already shown them what it looks like when people who know Meta ads use it.</p>
+      <div class="btns"><a class="btn solid" href="#price">See the price</a><a class="btn" href="#plan">See the plan</a></div>
+      <p class="prepared">Following our call on 17 December 2026.</p>
+    </div>
+
+    <div class="gap" id="gap">
+      <div class="gap-head"><b>The gap</b><span>Flip the switches</span></div>
+      <div class="sw">
+        <label for="tC">Your client uses Claude<small>The Sebastians of the world</small></label>
+        <span class="st" id="sC">On</span>
+        <span class="tg"><input type="checkbox" id="tC" checked aria-describedby="gapCap"><span></span></span>
+      </div>
+      <div class="sw">
+        <label for="tY">You use Claude properly<small>Set up, connected, every day</small></label>
+        <span class="st" id="sY">Off</span>
+        <span class="tg"><input type="checkbox" id="tY" aria-describedby="gapCap"><span></span></span>
+      </div>
+      <div class="bars" aria-hidden="true">
+        <div class="bar"><p><span>What you can do for a client</span></p><div class="track"><div class="fill y" id="fY"></div></div></div>
+        <div class="bar"><p><span>What they can do for themselves</span></p><div class="track"><div class="fill c" id="fC"></div></div></div>
+        <div class="gapline"><i id="gI"></i><em id="gE">the gap</em></div>
+      </div>
+      <div class="cap" id="gapCap" aria-live="polite"></div>
+      <p class="gap-foot">Not measured, just the argument from our call, drawn out.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="told">
+  <div class="wrap">
+    <p class="kick">What you told us</p>
+    <h2>You've seen it coming, and you'd rather move now.</h2>
+    <div class="told">
+      <div>
+        <div class="photo"><img src="img/dan-courtney-desk-1024x683.jpg" alt="Dan and Courtney at their desk" width="1024" height="683" loading="lazy"></div>
+        <p class="photo-cap">Ten years of Meta ads, and a 26-month average client relationship.</p>
+      </div>
+      <div class="quotes">
+        <div class="q"><blockquote>"I'd rather we try and adapt now ... sooner rather than later before everyone is trying to replace us with AI."</blockquote><cite>Dan</cite></div>
+        <div class="q"><blockquote>"All we hear is, AI's amazing, Claude's amazing, and it makes you feel more threatened."</blockquote><cite>Courtney</cite></div>
+        <div class="q"><blockquote>"I want someone to hold us like Nick used to and give us the confidence and the direction."</blockquote><cite>Dan</cite></div>
+        <div class="q"><blockquote>"I think I've been looking at it backwards ... by learning to do AI more, that will help us keep clients."</blockquote><cite>Dan</cite></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band navy" id="backwards">
+  <div class="wrap turn">
+    <div>
+      <p class="kick">The way round it</p>
+      <p class="big"><s>Keep clients, then learn AI.</s><br>Learn AI, and you keep clients.</p>
+    </div>
+    <div>
+      <p>Dan said it himself at the end of the call. Getting good at Claude is the plan, and it's what keeps the clients. Once you're using it every day, three things change:</p>
+      <ul class="facts" style="margin-top:22px">
+        <li><b>Clients can't match you</b><span>They can get a version of what you do out of Claude. They can't get ten years of Meta ads out of it. Same kitchen, same ingredients, and one of you is the chef.</span></li>
+        <li><b>You stop feeling threatened</b><span>Fish isn't worried about AI because he knows what it can and can't do. Once you do too, "Claude said this" gets an answer instead of a wobble.</span></li>
+        <li><b>You get time back</b><span>Campaign builds, call notes, reports. The donkey work goes to Claude, and your time goes on the thinking clients actually pay for.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="plan">
+  <div class="wrap">
+    <p class="kick">What you get</p>
+    <h2>Someone in your corner, every week.</h2>
+    <p class="lede">The push, the confidence and the direction. Like Nick was for you, and like Chris was for us.</p>
+    <div class="corner">
+      <ul class="incl">
+        <li><b>A weekly call</b><span>Non-negotiable for the first 90 days. You commit to what gets done this week, and next week we go through what did and didn't.</span></li>
+        <li><b>WhatsApp, within reason</b><span>A group with both of us. Ads gone sideways, a client pushing back, a proposal you want a second pair of eyes on.</span></li>
+        <li><b>Hands-on help</b><span>Ad leads the training, because he's the patient one. Fish is on hand for the deep end. Everything's done on your real clients, so it sticks.</span></li>
+        <li><b>Your own hub</b><span>Where you started, what you're working on, and everything you've built, in one place and updated after every call.</span></li>
+      </ul>
+      <div>
+        <div class="photo"><img src="img/courtney-booth-main-1024x684.jpg" alt="Courtney at the Impactful Marketing stand" width="1024" height="684" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="goal">
+  <div class="wrap">
+    <p class="kick">The goal</p>
+    <h2>You using AI properly, so you get even better.</h2>
+    <p class="lede">There's no fixed syllabus. Each week we pick whatever will make the biggest difference next, based on your clients and what's going on in the business. Along the way, we'll get into things like:</p>
+    <p class="topics"><span>Claude set up for how you work</span><i>/</i> <span>a memory for every client</span><i>/</i> <span>calls recorded and actioned</span><i>/</i> <span>Meta campaigns built with Claude</span><i>/</i> <span>better creative, faster</span><i>/</i> <span>reporting clients love</span><i>/</i> <span>your prices</span><i>/</i> <span>the "I could just use Claude" conversation</span><i>/</i> <span>selling your expertise</span><i>/</i> <span>things you could build for your clients</span></p>
+    <p class="topics-note">At 90 days we look back at how far you've come and decide what's next together.</p>
+  </div>
+</section>
+
+<section class="band" id="price">
+  <div class="wrap">
+    <p class="kick">The price</p>
+    <h2>One fee. Switch it on when you're ready.</h2>
+    <div class="price-grid">
+      <div class="adset">
+        <div class="as-head">
+          <span class="tg"><input type="checkbox" id="tGo" aria-describedby="goPill"><span></span></span>
+          <label for="tGo">Impactful Marketing x Test Tube Marketing</label>
+          <span class="pill" id="goPill">Off</span>
+        </div>
+        <dl>
+          <div class="as-row"><dt>Objective</dt><dd>Get you using AI properly, so you get even better at what you do.</dd></div>
+          <div class="as-row"><dt>Delivery</dt><dd>A weekly call, WhatsApp, and hands-on help with Claude.</dd></div>
+          <div class="as-row"><dt>Schedule</dt><dd>90 days to start, then month to month.</dd></div>
+          <div class="as-row"><dt>Budget</dt><dd><b>£1,250</b> <small>+ VAT a month</small></dd></div>
+        </dl>
+        <div class="as-go" id="goOff"><p>Ready? Flip the switch.</p></div>
+        <div class="as-go" id="goOn" hidden><p>Lovely. Send Ad a WhatsApp and we'll book your first session.</p><a class="btn solid" href="https://wa.me/447792406678?text=Hi%20Ad%2C%20we%27ve%20read%20the%20proposal%20and%20we%27re%20ready%20to%20get%20cracking." target="_blank" rel="noopener">Send Ad a WhatsApp</a></div>
+      </div>
+      <div class="side">
+        <h3>What we don't do.</h3>
+        <p class="small">So you know exactly what you're paying for.</p>
+        <ul>
+          <li><b>Run your clients' ads</b><span>That's your expertise. We make you faster and sharper at it.</span></li>
+          <li><b>Do it for you</b><span>You learn by doing it on your own clients. That's what makes it stick.</span></li>
+          <li><b>Talk to your clients</b><span>We stay behind the scenes. Your clients only ever see you.</span></li>
+        </ul>
+        <div class="keep">
+          <h3>Yours to keep.</h3>
+          <p class="small" style="font-size:16px">Every setup, template and system we build together is yours. If you stop working with us, nothing leaves with us.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band navy close" id="go">
+  <div class="wrap close-grid">
+    <div>
+      <h2>Choose your hard.</h2>
+      <p class="lede">Learning this is hard. Watching clients leave for Claude is harder. Send me a WhatsApp and we'll pick a day for the first session.</p>
+      <div class="btns"><a class="btn solid" href="https://wa.me/447792406678?text=Hi%20Ad%2C%20we%27ve%20read%20the%20proposal%20and%20we%27re%20ready%20to%20get%20cracking." target="_blank" rel="noopener">Send Ad a WhatsApp</a><a class="btn" style="border-color:#fff;color:#fff" href="#price">Back to the price</a></div>
+    </div>
+    <div class="photo"><img src="img/dan-speaking-event-1024x683.jpg" alt="Dan speaking at an event" width="1024" height="683" loading="lazy"></div>
+  </div>
+</section>
+
+<footer><div class="wrap">Prepared for Impactful Marketing by Test Tube Marketing, December 2026. Photographs: Impactful Marketing.</div></footer>
+
+<script>
+(function(){
+  // the gap: two switches, four states
+  var tC=document.getElementById('tC'),tY=document.getElementById('tY');
+  var fC=document.getElementById('fC'),fY=document.getElementById('fY');
+  var gI=document.getElementById('gI'),gE=document.getElementById('gE');
+  var sC=document.getElementById('sC'),sY=document.getElementById('sY');
+  var cap=document.getElementById('gapCap');
+  var S={
+    '00':{c:22,y:66,t:"A couple of years ago.",p:"Nobody had Claude. The gap was your experience, and that's what clients paid for."},
+    '10':{c:56,y:66,t:"Today.",p:"Your clients have Claude and you mostly don't, so the gap is closing fast. That's how the Warrior Academy went."},
+    '01':{c:22,y:94,t:"You with Claude, them without.",p:"Same clients, more done, and time back in your week."},
+    '11':{c:56,y:94,t:"Where we're taking you.",p:"Same tools as your clients, plus ten years of Meta ads. Give them an hour each and see whose is better."}
+  };
+  function draw(anim){
+    var k=(tC.checked?'1':'0')+(tY.checked?'1':'0'),s=S[k];
+    fC.style.width=s.c+'%';fY.style.width=s.y+'%';
+    var lo=Math.min(s.c,s.y),hi=Math.max(s.c,s.y);
+    gI.style.left=lo+'%';gI.style.width=(hi-lo)+'%';
+    gE.style.left=((lo+hi)/2)+'%';
+    sC.textContent=tC.checked?'On':'Off';sC.className='st'+(tC.checked?' on':'');
+    sY.textContent=tY.checked?'On':'Off';sY.className='st'+(tY.checked?' on':'');
+    cap.innerHTML='<b>'+s.t+'</b><p>'+s.p+'</p>';
+    if(anim){cap.classList.remove('swap');void cap.offsetWidth;cap.classList.add('swap');}
+  }
+  tC.addEventListener('change',function(){draw(true)});
+  tY.addEventListener('change',function(){draw(true)});
+  draw(false);
+})();
+(function(){
+  // the ad set: switch it on to get the WhatsApp button
+  var t=document.getElementById('tGo'),p=document.getElementById('goPill');
+  var off=document.getElementById('goOff'),on=document.getElementById('goOn');
+  t.addEventListener('change',function(){
+    p.textContent=t.checked?'Active':'Off';p.classList.toggle('on',t.checked);
+    off.hidden=t.checked;on.hidden=!t.checked;
+  });
+})();
+</script>
+</body>
+</html>
